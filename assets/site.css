@@ -84,3 +84,5 @@ button:hover{background:var(--green);color:#fff}
 .links a,.get a,.prof a{display:inline-block;padding-block:.3rem}
 }
 @media print{.top,.get,button,.files,.foot{display:none}}
+
+.pts{list-style:disc;margin:.6rem 0 1rem;padding-inline-start:1.3rem;font-size:1.05rem}.pts li{margin-block-end:.6rem;line-height:1.85}.pts li::marker{color:var(--rule)}[lang=en] .pts li{line-height:1.6}
