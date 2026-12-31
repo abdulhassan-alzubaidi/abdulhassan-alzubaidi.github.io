@@ -87,3 +87,4 @@ button:hover{background:var(--green);color:#fff}
 
 .pts{list-style:disc;margin:.6rem 0 1rem;padding-inline-start:1.3rem;font-size:1.05rem}.pts li{margin-block-end:.6rem;line-height:1.85}.pts li::marker{color:var(--rule)}[lang=en] .pts li{line-height:1.6}
 ol.pts{list-style:decimal;padding-inline-start:1.8rem}ol.pts li::marker{color:var(--green);font-weight:600}
+.plan{list-style:none;margin:.6rem 0 1rem;font-size:1.05rem}.plan>li{font-weight:600;margin-block-end:.9rem;line-height:1.8}.plan ul{list-style:disc;padding-inline-start:1.3rem;margin-block-start:.35rem;font-weight:400}.plan ul li{line-height:1.85}.plan ul li::marker{color:var(--rule)}.pg{color:var(--mute,#5b6a72);font-size:.9em;font-weight:400;white-space:nowrap}.law h3{font-size:1.05rem;margin-block-start:.6rem}
