@@ -215,6 +215,10 @@ ol.pts{list-style:decimal;padding-inline-start:1.9rem}
 .new a:hover{background:var(--leaf);color:var(--deep)}
 .new a:hover span{color:var(--deep)}
 .latest+.latest{margin-top:3.2rem;border-top:1px solid var(--gold)}
+.qa h3{font-size:1.38rem;line-height:1.7;margin-top:1.15rem;color:var(--lapis)}
+.qa p{font-size:1.28rem;line-height:1.95;text-wrap:pretty}
+.qa .note{margin-top:1rem;font-size:1.1rem;line-height:1.8}
+.also p+p{margin-top:.5rem}
 .also a{font-weight:700;font-size:1.3rem}
 .main .note+section{margin-top:1.2rem}
 @media (max-width:60rem){.new{max-width:none}}
