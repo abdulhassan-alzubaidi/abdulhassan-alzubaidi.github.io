@@ -88,6 +88,8 @@ a:hover{text-decoration-thickness:2px}
 .entry h4{font-weight:700;font-size:1.6rem;line-height:1.7;max-width:31em;text-wrap:pretty}
 .entry h4 a{text-decoration-color:transparent}
 .entry h4 a:hover{text-decoration-color:var(--leaf)}
+.title-en a{color:inherit;text-decoration-color:transparent}
+.title-en a:hover{text-decoration-color:var(--leaf)}
 .title-en{color:var(--soft);line-height:1.55;text-wrap:pretty}
 .entry .title-en{max-width:44rem;margin-top:.1rem;margin-inline-start:auto}
 .where{margin-top:.55rem;color:var(--ink)}
@@ -121,7 +123,7 @@ a:hover{text-decoration-thickness:2px}
 /* A single study */
 .masthead{padding-block:1.4rem 2.6rem}
 .masthead h1{font-weight:700;font-size:clamp(1.8rem,3.7vw,2.85rem);line-height:1.6;max-width:25em;text-wrap:pretty}
-.masthead .title-en{margin-top:.9rem;font-size:1.3rem;color:var(--pale);max-width:46rem;margin-inline-start:auto}
+.masthead .title-en{font-weight:400;margin-top:.9rem;font-size:1.3rem;color:var(--pale);max-width:46rem;margin-inline-start:auto}
 .authors{margin-top:.9rem;font-size:1.35rem;font-weight:700;color:var(--leaf)}
 .authors-en{color:var(--pale)}
 .get{display:flex;flex-wrap:wrap;gap:.8rem 1rem;margin-top:1.7rem}
@@ -167,7 +169,7 @@ ol.pts{list-style:decimal;padding-inline-start:1.9rem}
 .pn{font-weight:400;font-size:.7em;color:var(--gold);white-space:nowrap}
 .ref{list-style:decimal;padding-inline-start:2rem;margin-block:.4rem 1rem}
 .ref li{line-height:1.8;margin-bottom:.45rem;overflow-wrap:anywhere}
-.ref .en{text-align:left}
+.ref .en{text-align:left;margin-left:2.1rem}
 .ref bdi{unicode-bidi:isolate}
 .cite{margin-top:1rem;padding:1rem 1.3rem;border:1px solid var(--line);border-inline-start:3px double var(--gold);overflow-wrap:anywhere;line-height:1.75}
 .cite[lang=en]{text-align:left}
@@ -199,4 +201,21 @@ ol.pts{list-style:decimal;padding-inline-start:1.9rem}
   .pair{grid-template-columns:minmax(0,1fr)}
   .abs,.ft p,.ft .pts{font-size:1.24rem}
 }
-@media print{.top,.get,.acts,.toc,button,.files,.foot,.frieze,.shamsa,.close{display:none}.field{background:none;color:#000}.field a,.authors,.authors-en,.masthead .title-en{color:#000}.cols{display:block}.margin{position:static;max-height:none}}
+@media print{.top,.get,.acts,.toc,button,.files,.foot,.frieze,.shamsa,.close{display:none}.field{background:none;color:#000}.field a,.authors,.authors-en,.masthead .title-en{font-weight:400;color:#000}.cols{display:block}.margin{position:static;max-height:none}}
+
+/* The two studies of December 2026 */
+@media (min-width:46.01rem){.new ul{display:grid;grid-template-columns:1fr 1fr}.new li{display:grid}.new li+li{border-top:0!important;border-inline-start:1px solid var(--leaf)}}
+.new{margin-top:1rem;max-width:40rem}
+.new>p{color:var(--leaf);font-weight:700}
+.new ul{margin-top:.4rem;border:1px solid var(--leaf)}
+.new li+li{border-top:1px solid var(--leaf)}
+.new a{display:block;padding:.6rem 1.1rem .7rem;text-decoration:none;line-height:1.55;background:var(--deep)}
+.new b{display:block;font-size:1.24rem;line-height:1.5;text-wrap:balance}
+.new span{color:var(--pale);font-size:1.05rem}
+.new a:hover{background:var(--leaf);color:var(--deep)}
+.new a:hover span{color:var(--deep)}
+.latest+.latest{margin-top:3.2rem;border-top:1px solid var(--gold)}
+.also a{font-weight:700;font-size:1.3rem}
+.main .note+section{margin-top:1.2rem}
+@media (max-width:60rem){.new{max-width:none}}
+@media print{.also{display:none}}
